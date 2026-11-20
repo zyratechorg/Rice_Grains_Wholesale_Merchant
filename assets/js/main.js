@@ -248,11 +248,21 @@
   }
 
   // -------------------------------------------------------------------------
-  // 10. Smooth Back to Top
+  // 10. Smooth Floating Back to Top
   // -------------------------------------------------------------------------
-  document.querySelectorAll('[data-back-to-top]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+  const backToTopBtns = document.querySelectorAll('[data-back-to-top]');
+  if (backToTopBtns.length) {
+    const toggleBackToTop = () => {
+      const show = window.scrollY > 260;
+      backToTopBtns.forEach((btn) => btn.classList.toggle('visible', show));
+    };
+    window.addEventListener('scroll', toggleBackToTop, { passive: true });
+    toggleBackToTop();
+
+    backToTopBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
     });
-  });
+  }
 })();
