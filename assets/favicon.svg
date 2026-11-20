@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#4E2F1B"/>
+  <rect x="4" y="4" width="56" height="56" rx="13" stroke="#D9A54C" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Central Wheat & Rice Stalk -->
+  <path d="M32 50V15" stroke="#D9A54C" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Top Kernel -->
+  <path d="M32 11C35.2 14.5 35.2 19.5 32 23C28.8 19.5 28.8 14.5 32 11Z" fill="#FAF7F2"/>
+  <!-- Left Grain Pair -->
+  <path d="M29.5 24.5C24.5 23.5 20.5 19.5 20 15C24.8 15.5 28.5 19.5 29.5 24.5Z" fill="#E8C688"/>
+  <path d="M29.5 33C24 32 19.5 27.5 19 22.5C24.2 23 28.5 27.5 29.5 33Z" fill="#FAF7F2"/>
+  <path d="M29.5 41.5C24 40.5 19.5 36 19 31C24.2 31.5 28.5 36 29.5 41.5Z" fill="#E8C688"/>
+  <!-- Right Grain Pair -->
+  <path d="M34.5 24.5C39.5 23.5 43.5 19.5 44 15C39.2 15.5 35.5 19.5 34.5 24.5Z" fill="#E8C688"/>
+  <path d="M34.5 33C40 32 44.5 27.5 45 22.5C39.8 23 35.5 27.5 34.5 33Z" fill="#FAF7F2"/>
+  <path d="M34.5 41.5C40 40.5 44.5 36 45 31C39.8 31.5 35.5 36 34.5 41.5Z" fill="#E8C688"/>
+  <!-- Horizon Base -->
+  <path d="M18 51.5C22.4 53.5 27.1 54.5 32 54.5C36.9 54.5 41.6 53.5 46 51.5" stroke="#D9A54C" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
